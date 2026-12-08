@@ -1,9 +1,13 @@
 # Koa GCS
 
+> [!WARNING]
+> **This project is no longer maintained and has been archived.**
+> It relies on deprecated packages (`koa-multer`, `imagemagick-stream`) and an old `@google-cloud/storage`.
+> For new projects, consider generating a [V4 signed URL](https://cloud.google.com/storage/docs/access-control/signed-urls) on the server and uploading directly from the browser to GCS, or use [`@koa/multer`](https://github.com/koajs/multer) with the latest `@google-cloud/storage`.
+
 Koa GCS middleware
 
 ![npm downloads](https://img.shields.io/npm/dt/koa-gcs.svg)
-[![Dependency Status](https://img.shields.io/david/alincode/koa-gcs.svg?style=flat)](https://david-dm.org/alincode/koa-gcs)
 [![NPM version][npm-image]][npm-url]
 
 ### Maintainers
